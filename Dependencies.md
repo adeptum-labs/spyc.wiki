@@ -8,6 +8,13 @@ drawn. Java and Kotlin are drawn as packages, and Python, JavaScript, TypeScript
 The graph is built in the background after the symbols; `G` says `Reading imports` until it is ready, and shows it as soon
 as it is.
 
+## Tests
+
+The graph shows the code of the project without its test files. `t` switches to the graph with them, and back; the top
+line tells which is shown. A file is a test when it is in a `test`, `tests`, `__tests__`, `spec` or `specs` directory, or is
+named like one: `test_x.py`, `x_test.py`, `x_test.go`, `x.test.ts`, `x.spec.ts`, `XTest.java`, `XTests.kt`. A project
+without test files has no `t`.
+
 ## How each language is read
 
 - **Java and Kotlin:** imports, and classes of the same package (or of a wildcard-imported package) that a file uses by
