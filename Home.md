@@ -1,9 +1,9 @@
 # spyc
 
-Documentation for [spyc](https://github.com/adeptum-labs/spyc). The README gives an overview and covers install and
-usage.
+Documentation for [spyc](https://github.com/adeptum-labs/spyc).
 
-- [[Screenshots]]: the code, the overview, the log and the dependency graph
+![The overview of a project](https://raw.githubusercontent.com/adeptum-labs/spyc/master/docs/overview.svg)
+
 - [[Keys]]: every key, what spyc knows of definitions, and what git adds
 - [[Dependencies]]: the layered dependency diagram and how each language is read
 - [[Coverage]]: the reports that are read and what the margin, tree and overview show

@@ -1,5 +1,7 @@
 # Coverage
 
+![A file with coverage marks in the margin, changed lines marked, and shares in the tree](https://raw.githubusercontent.com/adeptum-labs/spyc/master/docs/code.svg)
+
 spyc reads LCOV, Cobertura, JaCoCo XML and Go cover profiles. Reports are recognised by their content and looked for by
 their usual names (`lcov.info`, `coverage.xml`, `jacoco.xml`, `jacocoTestReport.xml`, `cover.out` and so on) up to six
 directories down, build output included; `--coverage FILE` names them instead and may be given more than once. Several

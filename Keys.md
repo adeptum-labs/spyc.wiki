@@ -47,6 +47,8 @@ Bash and Markdown headings.
 
 ## Git
 
+![The commit log with the diff of a commit](https://raw.githubusercontent.com/adeptum-labs/spyc/master/docs/log.svg)
+
 In a git repository the tree marks changed files and their directories, the code view marks added, changed and
 deleted lines in the margin, and the overview and the title tell the branch, the number of changes and the last
 commit. In a branch view the tree, the code, the search, the outline and the graph read from the branch, the log

@@ -1,5 +1,7 @@
 # Dependencies
 
+![The dependency graph of a package, with web above storage above the files they share](https://raw.githubusercontent.com/adeptum-labs/spyc/master/docs/graph.svg)
+
 `G` draws the dependencies of the project as boxes in layers: what depends on something is above it, and a dashed line
 with a number, the files behind it, runs from each box to the ones it depends on. A box is a package or directory with
 everything below it rolled up; `Enter` goes into one and shows its parts, and below the deepest package the boxes are the
