@@ -12,13 +12,14 @@ as it is.
 
 ## Impact
 
-![The impact of the storage box: web, which depends on it, is marked, and the files it depends on are dim](https://raw.githubusercontent.com/adeptum-labs/spyc/master/docs/impact.svg)
+![The impact of the pricing box: api, web, billing and cart depend on it and are marked, and the other boxes are dim](https://raw.githubusercontent.com/adeptum-labs/spyc/master/docs/impact.svg)
 
 `i` answers what a change would reach. With a box selected, the first press marks every box that depends on it, directly
 or through others, and the lines between them; everything else turns dim. The top line counts them, such as
 `2 dependents in all`. The second press marks the other way, everything the box depends on, directly or through others.
-In the picture `storage` is selected: `web` depends on it and is marked, while `(files)`, which
-`storage` itself depends on, is dim. The third press turns it off. The marks follow the selection, so the arrow keys and `Tab` show the impact of the next
+In the picture `pricing` is selected: `billing` and `cart` use it directly and `api` and `web` through them, so
+the four are marked and the lines between them are bright, while `accounts`, `search`, `catalog`, `payments`, `storage` and
+`money` are dim. The third press turns it off. The marks follow the selection, so the arrow keys and `Tab` show the impact of the next
 box, and going into a box or out of it turns them off.
 
 Only the boxes of the level that is drawn are counted. A box in a cycle reaches the others in the cycle in both
