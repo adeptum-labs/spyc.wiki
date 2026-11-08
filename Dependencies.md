@@ -10,6 +10,19 @@ drawn. Java and Kotlin are drawn as packages, and Python, JavaScript, TypeScript
 The graph is built in the background after the symbols; `G` says `Reading imports` until it is ready, and shows it as soon
 as it is.
 
+## Impact
+
+![The graph with the boxes that depend on the selected box marked, and the lines between them](https://raw.githubusercontent.com/adeptum-labs/spyc/master/docs/impact.svg)
+
+`i` answers what a change would reach. With a box selected, the first press marks every box that depends on it, directly
+or through others, and the lines between them; everything else turns dim. The top line counts them, such as
+`2 dependents in all`. The second press marks the other way, everything the box depends on, directly or through others.
+The third press turns it off. The marks follow the selection, so the arrow keys and `Tab` show the impact of the next
+box, and going into a box or out of it turns them off.
+
+Only the boxes of the level that is drawn are counted. A box in a cycle reaches the others in the cycle in both
+directions, so they are always among its dependents.
+
 ## Tests
 
 The graph shows the code of the project without its test files. `t` switches to the graph with them, and back; the top

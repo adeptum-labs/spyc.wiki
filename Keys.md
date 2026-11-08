@@ -9,6 +9,7 @@
 | `o` | Outline: the definitions of the open file |
 | `t` | Find a definition anywhere in the project |
 | `d` | Go to the definition of the name under the cursor, the nearest first; `[` comes back |
+| `u` | Find where the name under the cursor is used, as text, without the lines that define it; `Enter` jumps there and `[` comes back; see [Usages](#usages) |
 | `/` | Find in the file; `n` and `N` step through the matches |
 | `:` | Go to a line |
 | `[` `]` | Back and forward through the files you have visited |
@@ -18,7 +19,7 @@
 | `g` | All uncommitted changes, staged or not, and new files, as one diff |
 | `b` | Show who last changed each line; `Enter` on a line opens that commit |
 | `c` | Show or hide what the tests ran, from the [[Coverage]] reports |
-| `G` | [[Dependencies]] graph: the packages of one level as layered boxes, what depends on what above what it depends on, with a count on each line; arrow keys or `Tab` select, `Enter` goes into a box, `Backspace` out of it, `/` finds, `c` finds cycles, `o` opens the code |
+| `G` | [[Dependencies]] graph: the packages of one level as layered boxes, what depends on what above what it depends on, with a count on each line; arrow keys or `Tab` select, `Enter` goes into a box, `Backspace` out of it, `/` finds, `c` finds cycles, `i` shows what depends on a box and then what it depends on, `o` opens the code |
 | `a` | [[Asking Claude]] to describe the directory, package, file or class; only when `claude` is installed and logged in |
 | `e` | Edit in `$VISUAL` or `$EDITOR` at the cursor line |
 | `p` | Copy `path:line` to the clipboard |
@@ -44,6 +45,18 @@ The mouse works too: click to place the cursor, scroll to move.
 
 Outline and go-to-definition know the definitions of Python, Java, Kotlin, Go, Rust, JavaScript, TypeScript, C, C++,
 Bash and Markdown headings.
+
+## Usages
+
+![The usages of a function: the lines that call it, with the file and line of each and a preview](https://raw.githubusercontent.com/adeptum-labs/spyc/master/docs/usages.svg)
+
+`d` goes to a definition; `u` goes the other way and lists where the name under the cursor is used. It is a text
+search over the files of the project for the whole word, in the list of the search with a preview of each hit, and the
+lines that define the name are left out, in this file and in the others. `Enter` opens a hit at its line, `[` comes
+back, and `Esc` closes the list. `F2` turns the search into a pattern and `F3` turns whole words off, as in `s`.
+
+The search reads text, not the structure of the code, so a name in a comment or a string is a hit too, and so is
+another function that has the same name. In a branch view the list reads the files of the branch.
 
 ## Git
 
