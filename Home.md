@@ -1,7 +1,7 @@
 [spyc](https://github.com/adeptum-labs/spyc) is a terminal viewer for browsing code bases. It finds the project you
 point it at, shows an overview of it and lists its files as a tree beside the colored code. It searches the project,
-finds definitions, shows the history from git, draws the dependencies and marks what the tests ran. These pages
-describe each part in full.
+finds definitions, shows the history from git, submodules included, draws the dependencies and marks what the tests ran.
+These pages describe each part in full.
 
 ![The overview of a project](https://raw.githubusercontent.com/adeptum-labs/spyc/master/docs/overview.svg)
 

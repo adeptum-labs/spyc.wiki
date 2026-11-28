@@ -28,6 +28,7 @@
 | `>` `<` | Widen or narrow the file tree; dragging the line beside it with the mouse resizes it too, and the width is remembered |
 | `.` | Show or hide files that git ignores |
 | `R` | Read the file list again |
+| `S` | Enter the selected submodule, or the one of the open file, as a project of its own; `S` again goes back out |
 | `r` | Rendered or source view of a Markdown file |
 | `Tab` | Switch between the tree and the code |
 | `?` | The key reference |
